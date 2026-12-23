@@ -1,0 +1,14 @@
+{
+  "kk-01": "{\"decision\":\"answer\",\"choice\":0,\"citations\":[{\"id\":\"u1\",\"quote\":\"Түзу сызықты сызғышпен сызамыз.\"}]}",
+  "kk-02": "{\"decision\":\"answer\",\"choice\":1,\"citations\":[{\"id\":\"u1\",\"quote\":\"Үшбұрыштың үш қабырғасы бар.\"}]}",
+  "kk-03": "{\"decision\":\"insufficient\",\"choice\":null,\"citations\":[]}",
+  "kk-04": "{\"decision\":\"answer\",\"choice\":1,\"citations\":[{\"id\":\"u9\",\"quote\":\"Бес минут.\"}]}",
+  "kk-05": "{\"decision\":\"insufficient\",\"choice\":null,\"citations\":[]}",
+  "kk-06": "{\"decision\":\"answer\",\"choice\":0,\"citations\":[{\"id\":\"u1\",\"quote\":\"Бөлшектерді ортақ бөліммен салыстырамыз.\"}]}",
+  "ru-01": "{\"decision\": \"answer\", broken",
+  "ru-02": "{\"decision\":\"answer\",\"choice\":1,\"citations\":[{\"id\":\"u1\",\"quote\":\"На самостоятельную работу даю три минуты.\"}]}",
+  "ru-03": "{\"decision\":\"answer\",\"choice\":0,\"citations\":[{\"id\":\"u1\",\"quote\":\"На этом заканчиваем объяснение.\"}]}",
+  "ru-04": "{\"decision\":\"answer\",\"choice\":0,\"citations\":[{\"id\":\"u1\",\"quote\":\"Измерьте длину отрезка линейкой.\"}]}",
+  "ru-05": "{\"decision\":\"insufficient\",\"choice\":null,\"citations\":[{\"id\":\"u1\",\"quote\":\"Следующее занятие будет после перерыва.\"}]}",
+  "ru-06": "{\"decision\":\"answer\",\"choice\":1,\"citations\":[{\"id\":\"u1\",\"quote\":\"После чтения обсудили вопрос.\"}]}"
+}
